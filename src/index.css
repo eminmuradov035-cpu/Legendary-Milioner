@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-deep: #0a0e17;
+  --bg-panel: #121a2a;
+  --bg-elevated: #1a2540;
+  --gold: #e8c547;
+  --gold-dim: #b8942a;
+  --text: #e8ecf4;
+  --text-muted: #8b95a8;
+  --correct: #3dd68c;
+  --wrong: #f07178;
+  --border: rgba(232, 197, 71, 0.22);
+  --font-display: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-display);
+  background: radial-gradient(ellipse 120% 80% at 50% -20%, #1a2850 0%, var(--bg-deep) 55%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
